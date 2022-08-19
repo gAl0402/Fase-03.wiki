@@ -2,7 +2,7 @@ Enlaces contenidos dentro de la Wiki:
 
 "Requerimientos":Requerimientos
 "Entorno de desarrollo":entorno
-"Configuraci+on del sistema":compilado
+"Configuración del sistema":Configuración
 "Prueba de validación de la instalación":Prueba
 "comp produc":compil_produccGuía de contribución 
 "Roadmap":Roadmap
