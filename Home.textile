@@ -3,6 +3,6 @@ Enlaces contenidos dentro de la Wiki:
 "Requerimientos":Requerimientos
 "Entorno de desarrollo":Entorno de desarrollo
 "conf sist":conf_del_sistem
-"Prueba":prueba_entorno
+"Prueba":Prueba de validación de la instalación
 "comp produc":compil_produccGuía de contribución 
 "Roadmap":Roadmap
