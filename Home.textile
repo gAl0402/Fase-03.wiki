@@ -1,9 +1,8 @@
 Enlaces contenidos dentro de la Wiki:
 
-Requerimientos 
-Entorno de desarrollo
-Configuración del sistema
-Prueba de entorno
-Compilado de producción 
-Guía de contribución 
-Readmap
+"Requerimientos":req_
+"Entorno":ent_desarrollo
+"conf sist":conf_del_sistem
+"Prueba":prueba_entorno
+"comp produc":compil_produccGuía de contribución 
+"Roadmap":road_map
