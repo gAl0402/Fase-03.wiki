@@ -5,5 +5,5 @@ Enlaces contenidos dentro de la Wiki:
 "Configuración del sistema":Configuración
 "Prueba de validación de la instalación":Prueba
 "comp produc":compilado
-Guía de contribución 
+"Guía de contibución":Guía
 "Roadmap":Roadmap
