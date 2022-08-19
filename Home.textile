@@ -1,6 +1,6 @@
 Enlaces contenidos dentro de la Wiki:
 
-"Requerimientos":req_
+"Requerimientos":Requerimientos
 "Entorno":ent_desarrollo
 "conf sist":conf_del_sistem
 "Prueba":prueba_entorno
