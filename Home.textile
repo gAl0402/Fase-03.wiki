@@ -4,5 +4,6 @@ Enlaces contenidos dentro de la Wiki:
 "Entorno de desarrollo":entorno
 "Configuración del sistema":Configuración
 "Prueba de validación de la instalación":Prueba
-"comp produc":compil_produccGuía de contribución 
+"comp produc":compilado
+Guía de contribución 
 "Roadmap":Roadmap
