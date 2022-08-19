@@ -1,7 +1,7 @@
 Enlaces contenidos dentro de la Wiki:
 
 "Requerimientos":Requerimientos
-"Entorno de desarrollo":Entorno de desarrollo
+"Entorno ":Entorno de desarrollo
 "conf sist":conf_del_sistem
 "Prueba":prueba_entorno
 "comp produc":compil_produccGuía de contribución 
